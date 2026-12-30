@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.zip
+*.pdf
+*.jpg
+*.pth
+*.npy
+*.npz
+*.txt
+!requirements.txt
+.venv/
+data/
+project5/
+outputs/
+.cache/
+.idea/
+.vscode/
