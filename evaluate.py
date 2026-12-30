@@ -86,7 +86,7 @@ def main():
     parser.add_argument("archive")
     args = parser.parse_args()
     folder = Path("outputs")
-    config = json.loads((folder / "config.json").read_text(encoding="utf8"))
+    config = json.loads((folder / "final.json").read_text(encoding="utf8"))
     ids, texts, y, views, parts = prepare(args.archive)
     evaluate(ids, texts, y, views, parts, config, folder)
     test = np.arange(len(y), len(ids))
